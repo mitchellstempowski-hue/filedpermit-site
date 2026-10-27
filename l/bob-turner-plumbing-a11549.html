@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plumbing permits in Troy — your FiledPermit list</title><style>
+:root{--accent:#0b5fa5;--accent-dark:#084a82;--accent-bright:#2f80c1;--ink:#0d1b2a;--ink-soft:#31435a;--muted:#5a6a78;--line:#dde5ec;--bg-soft:#f2f6fa;--radius:14px;--shadow:0 1px 2px rgba(13,27,42,.05),0 10px 30px rgba(13,27,42,.07);--shadow-btn:0 6px 18px rgba(11,95,165,.35)}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}h1,h2{letter-spacing:-.02em}
+header{position:sticky;top:0;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:13px 0;z-index:5}
+.brand{font-weight:750;font-size:1.22rem;display:inline-flex;align-items:center;gap:10px}
+.brand::before{content:"F";display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--accent-bright),var(--accent-dark));color:#fff;font-weight:800;box-shadow:var(--shadow-btn)}
+.hero{padding:52px 0 34px;background:linear-gradient(180deg,rgba(255,255,255,0) 55%,#fff 100%),linear-gradient(rgba(11,95,165,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(11,95,165,.055) 1px,transparent 1px),linear-gradient(180deg,#eef5fb,#fff 90%);background-size:100% 100%,30px 30px,30px 30px,100% 100%}
+.hero h1{font-size:2.1rem;line-height:1.2;margin-bottom:12px}.hero p{color:var(--ink-soft);max-width:680px}
+.totals{display:flex;flex-wrap:wrap;gap:14px;margin:26px 0 6px}.total{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 20px;min-width:170px}
+.total b{display:block;font-size:1.7rem;color:var(--accent);letter-spacing:-.02em;font-variant-numeric:tabular-nums}.total span{color:var(--muted);font-size:.92rem}
+.timeline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--ink-soft);font-size:.95rem;margin:18px 0 4px}.timeline .arr{color:var(--accent);font-weight:800}
+section{padding:34px 0}h2{font-size:1.4rem;margin-bottom:14px}
+.row-card{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);padding:16px 20px;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+.row-scope{font-weight:650;display:block}.row-meta{color:var(--muted);font-size:.92rem;display:block}
+.row-side{text-align:right}.row-value{font-weight:750;color:var(--accent);font-size:1.15rem;font-variant-numeric:tabular-nums;display:block}
+.row-contact{color:var(--muted);font-size:.92rem;display:block}
+.locked{position:relative;border:1px dashed var(--line);border-radius:var(--radius);padding:18px 20px;background:var(--bg-soft);overflow:hidden}
+.locked .blur{filter:blur(3px);opacity:.55;pointer-events:none}
+.locked-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:1.05rem;background:rgba(242,246,250,.45);padding:20px}
+.excl{border:1px solid var(--accent);background:linear-gradient(180deg,#f4f9fd,#fff);border-radius:var(--radius);padding:18px 20px;font-weight:600}
+.plans{display:grid;gap:18px}@media(min-width:700px){.plans{grid-template-columns:1fr 1fr}}
+.plan{border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);padding:24px}
+.plan.featured{border:1.5px solid var(--accent)}.plan h3{color:var(--muted);text-transform:uppercase;letter-spacing:.05em;font-size:.95rem;margin-bottom:8px}
+.price{font-size:2.1rem;font-weight:750;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.price .per{font-size:1rem;color:var(--muted);font-weight:500}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--accent-bright),var(--accent) 55%,var(--accent-dark));color:#fff;font-weight:650;text-decoration:none;border:none;border-radius:11px;padding:14px 26px;min-height:50px;box-shadow:var(--shadow-btn);cursor:pointer;font-size:1.02rem;margin-top:14px}
+.guarantee{margin-top:16px;color:var(--ink-soft);font-size:.95rem}.bump{margin-top:14px;background:var(--bg-soft);border-radius:10px;padding:12px 14px;font-size:.95rem}
+.unlock{background:var(--bg-soft);border-radius:18px;padding:28px 24px;box-shadow:var(--shadow)}
+.unlock form{display:grid;gap:12px;max-width:480px}.unlock input{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;min-height:50px;width:100%}
+footer{background:var(--ink);color:#aebdc9;padding:34px 0 40px;font-size:.92rem;margin-top:20px}footer strong{color:#fff}
+.note{color:var(--muted);font-size:.92rem}
+</style></head>
+<body>
+<header><div class="wrap"><span class="brand">FiledPermit</span></div></header>
+<div class="hero"><div class="wrap">
+<h1>Plumbing permits filed in Troy — built for Bob Turner Plumbing</h1>
+<p>Real permits from Troy's own public records, Oct 13–26. Subscribers get every row with the GC or owner's phone and email, plus a first-touch line written for each one — every Monday by 6 AM.</p>
+<div class="totals"><div class="total"><b>25</b><span>permits in Troy, Oct 13–26</span></div><div class="total"><b>$125,000</b><span>in declared project value</span></div></div>
+<div class="timeline"><span>Permits filed in Troy</span><span class="arr">→</span><span>we pull &amp; clean them nightly</span><span class="arr">→</span><span>full list with contacts in your inbox Monday 6 AM</span></div>
+</div></div>
+<section><div class="wrap"><h2>Five of this window's permits</h2>
+<div class="row-card"><div><span class="row-scope">C- ATTACHED- INTERIOR ALTERATION: CHANGING CURRENT SPACE TO PHYSICAL THERAPY OFFICE (DEMO SOME WALLS, SOME PLUMBING, SOME ELECTRICAL, A FEW NEW WALLS, MINOR HVAC, PAINTING &amp; FLOORING)- MBC 2021</span><span class="row-meta">1301 W Long Lake 190 · Troy · filed Oct 16, 2026 · filed by Ompt Specialists, Inc.</span></div><div class="row-side"><span class="row-value">$125,000</span><span class="row-contact">Contact on the full list</span></div></div><div class="row-card"><div><span class="row-scope">Install 6 Gallon electric Bradford White water heater.</span><span class="row-meta">4048 Rochester · Troy · filed Oct 23, 2026 · filed by Hancock, Samuel</span></div><div class="row-side"><span class="row-value">value not published</span><span class="row-contact">Contact on the full list</span></div></div><div class="row-card"><div><span class="row-scope">furnace and humidifier replacement</span><span class="row-meta">5719 Whitfield · Troy · filed Oct 23, 2026 · filed by Robert N Hedlund</span></div><div class="row-side"><span class="row-value">value not published</span><span class="row-contact">Contact on the full list</span></div></div><div class="row-card"><div><span class="row-scope">Replacing humidifier</span><span class="row-meta">143 Pheasant Run · Troy · filed Oct 23, 2026 · filed by Jason M Hodgson</span></div><div class="row-side"><span class="row-value">value not published</span><span class="row-contact">Contact on the full list</span></div></div><div class="row-card"><div><span class="row-scope">Install toilet ,lavatory sink,laundry sink,washer with drain lines and water lines.</span><span class="row-meta">322 Burtman · Troy · filed Oct 22, 2026 · filed by Atanassov, Atanas H.</span></div><div class="row-side"><span class="row-value">value not published</span><span class="row-contact">Contact on the full list</span></div></div>
+<div class="locked"><div class="blur"><div class="row-card"><div><span class="row-scope">Suite renovation PB2026-2211</span><span class="row-meta">901 Wilshire 125 · Troy · filed Oct 22, 2026 · filed by Dascenzo, Brian R</span></div><div class="row-side"><span class="row-value">value not published</span><span class="row-contact">Contact locked</span></div></div><div class="row-card"><div><span class="row-scope">ROUGH PLUMBING AND FINAL PLUMBING</span><span class="row-meta">1311 Cadmus · Troy · filed Oct 22, 2026 · filed by Shannon Mike Wilson</span></div><div class="row-side"><span class="row-value">value not published</span><span class="row-contact">Contact locked</span></div></div><div class="row-card"><div><span class="row-scope">Break and remove slab to replace up to 25 ft of deteriorated under-floor 3–4 in drain with new PVC, pea-stone bedding, backfill, vapor barrier, and re-pour concrete to rough grade; no structural change. Hydro-jet and prepare existing PVC sewer, then install a 28 ft (6 in dia) cured-in-place structural inversion liner from basement cleanout to city tap with no excavation or floor break; no structural change.</span><span class="row-meta">5192 Hale · Troy · filed Oct 22, 2026 · filed by Bergstrom, Matthew B</span></div><div class="row-side"><span class="row-value">value not published</span><span class="row-contact">Contact locked</span></div></div></div><div class="locked-label">+ 20 more permits in Troy, Oct 13–26 — unlock the full list below</div></div>
+<p class="note" style="margin-top:12px">Contact details are on the full list — we never guess a phone or email; every one is pulled from a public record or the firm's own site.</p>
+</div></section>
+<section style="padding-top:6px"><div class="wrap">
+<div class="excl">Territory Exclusive for plumbing in Troy: <span style="color:var(--accent)">available</span> — one subscriber per trade per city set. When it's taken, it's taken.</div>
+<h2 style="margin-top:26px">Keep getting this list</h2>
+<div class="plans">
+<div class="plan"><h3>Standard</h3><p class="price">$99<span class="per">/mo</span></p>
+<p>Every matching permit in your cities, every Monday by 6 AM — contacts and first-touch lines included. Month-to-month. Or $990/yr (two months free) at checkout.</p>
+<a class="btn" href="https://buy.stripe.com/cNidR93r7cft8xOcQnfMA00">Start — $99/mo</a><br><a href="https://buy.stripe.com/9B6dR9f9PenB5lC7w3fMA01" style="color:var(--accent);font-weight:600">or $990/yr — two months free</a></div>
+<div class="plan featured"><h3>Territory Exclusive</h3><p class="price">$249<span class="per">/mo</span></p>
+<p>Everything in Standard, and you are the only plumbing subscriber who gets your cities. Nobody else in your trade sees this list.</p>
+<a class="btn" href="https://buy.stripe.com/fZubJ16DjgvJ7tK6rZfMA02">Start Exclusive — $249/mo</a></div>
+</div>
+<p class="guarantee"><strong>The guarantee, in writing:</strong> fewer than 10 matching permits in your cities in a month? That month is free. Permits filed in your cities that we miss? You don't pay for that period. Cancel by reply, any time — no contract, no call required.</p>
+<div class="bump"><strong>Want the last 90 days too?</strong> Add the one-time 90-day backfill for your cities — same format, contacts included — for <strong>$49</strong>. <a href="https://buy.stripe.com/6oU3cv6Dj3IX7tKcQnfMA03" style="color:var(--accent);font-weight:600">Add the backfill</a></div>
+</div></section>
+<section style="padding-top:6px"><div class="wrap"><div class="unlock">
+<h2>Get this full list free</h2>
+<p style="color:var(--muted);margin-bottom:16px">All 25 rows, contacts on, first-touch line per row. No card — the first list is free. If it's useful, $99/mo after.</p>
+<form id="unlock-form" action="https://api.web3forms.com/submit" method="post">
+<input type="hidden" name="access_key" value="1657aba7-394d-40fb-bae9-c0aa68e5c008">
+<input type="hidden" name="subject" value="FiledPermit list unlock — Bob Turner Plumbing">
+<input type="hidden" name="from_name" value="FiledPermit list page">
+<input type="hidden" name="token" value="bob-turner-plumbing-a11549">
+<input type="hidden" name="business" value="Bob Turner Plumbing">
+<input type="hidden" name="trade" value="plumbing">
+<input type="text" name="name" placeholder="Your name" required>
+<input type="email" name="email" placeholder="Email for the full list" required>
+<button class="btn" type="submit">Send my full free list</button>
+</form>
+<div id="unlock-done" hidden><h3>Done — watch your inbox.</h3><p>Your full list is being prepared with contacts and first-touch lines. It comes from hello@filedpermit.com.</p></div>
+</div></div></section>
+<footer><div class="wrap"><p><strong>FiledPermit</strong> · filedpermit.com</p>
+<p>Built from Troy's public permit records, Oct 13–26. Cancel or unsubscribe any time by replying to any email we send.</p></div></footer>
+<script>
+try{var fd=new FormData();fd.append('access_key','1657aba7-394d-40fb-bae9-c0aa68e5c008');fd.append('form_name','FiledPermit list view');fd.append('subject','FiledPermit list VIEW — Bob Turner Plumbing');fd.append('token','bob-turner-plumbing-a11549');fd.append('business','Bob Turner Plumbing');fd.append('trade','plumbing');fetch('https://api.web3forms.com/submit',{method:'POST',body:fd,keepalive:true}).catch(function(){});}catch(e){}
+document.getElementById('unlock-form').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(){f.hidden=true;document.getElementById('unlock-done').hidden=false;}).catch(function(){f.submit();});});
+</script>
+</body></html>
