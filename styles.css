@@ -297,6 +297,7 @@ section { padding: 56px 0; }
   .hero { padding: 92px 0 76px; }
   .proof-grid { grid-template-columns: repeat(3, 1fr); }
   .price-grid { grid-template-columns: repeat(3, 1fr); }
+  .price-grid.two { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
   .price-card.featured { transform: translateY(-6px); }
   .sample-side { text-align: right; }
   .signup-box { padding: 42px 38px; }
