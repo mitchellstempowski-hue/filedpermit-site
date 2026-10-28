@@ -8,6 +8,14 @@
   var errorBox = document.getElementById('form-error');
   if (!form) return;
 
+  // Referral capture: a subscriber's link (filedpermit.com/?ref=CODE)
+  // stamps the code into the signup so the credit can be tracked.
+  try {
+    var ref = new URLSearchParams(window.location.search).get('ref');
+    var refField = document.getElementById('f-ref');
+    if (ref && refField) refField.value = ref.slice(0, 40);
+  } catch (e) { /* no ref — nothing to stamp */ }
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (!form.checkValidity()) {
