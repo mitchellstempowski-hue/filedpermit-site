@@ -301,6 +301,19 @@ section { padding: 56px 0; }
 .angi-line { font-weight: 650; margin-bottom: 10px; }
 .guarantee-inline { color: var(--ink-soft); font-size: 0.95rem; margin-top: 12px; max-width: 720px; }
 .guarantee-top { margin-top: 0; margin-bottom: 22px; border-top: none; border-bottom: 1px solid var(--line); padding-top: 0; padding-bottom: 20px; }
+.worked-example { background: var(--bg-soft); }
+.worked-label { color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.85rem; margin-bottom: 6px; }
+.worked-action { margin-top: 10px; color: var(--ink-soft); font-size: 0.95rem; }
+.deadline-banner {
+  border: 1.5px solid var(--accent);
+  background: linear-gradient(180deg, #f4f9fd 0%, #ffffff 100%);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  font-weight: 650;
+  color: var(--ink);
+  margin-bottom: 20px;
+  max-width: 720px;
+}
 .faq-item { margin-bottom: 20px; }
 .faq-item h3 { font-size: 1.05rem; margin-bottom: 6px; }
 .faq-item p { color: var(--ink-soft); max-width: 720px; }
