@@ -44,9 +44,14 @@ Counts from Troy's own public permit records: 863 permits filed Sep 28 – Oct 2
 
 - https://filedpermit.com/lookup — every building permit filed in Troy, MI, in the latest hand-verified week (301 permits, Oct 27 – Nov 2, 2026), searchable by street and trade, free with no email required. Filer names shown in full (public record); phone/email contacts are the subscriber layer. Free email alerts for new Troy permits in your trade are offered on the same page.
 
+## Original data — Michigan Permit Index
+
+- https://filedpermit.com/michigan-permit-index — FiledPermit's original-data index of building permits filed in Troy, MI (the first hand-verified city; more added only as feeds pass the same verification). Across the two most recent measured windows (Sep 28 – Oct 24, 2026 and Oct 27 – Nov 2, 2026): 1164 permits, $20,564,179 in declared project value. In the hand-check week (Oct 27 – Nov 2, 2026), 301 permits were filed. Updated in place at this permanent URL; media contact hello@filedpermit.com / (586) 203-9434.
+
 ## Key pages
 
 - Home / free-list signup: https://filedpermit.com/
+- Michigan Permit Index (original data): https://filedpermit.com/michigan-permit-index
 - Free Troy permit lookup + alerts: https://filedpermit.com/lookup
 - Referral program (one free month when a referred subscriber pays month one): https://filedpermit.com/referral
 - Sitemap: https://filedpermit.com/sitemap.xml
