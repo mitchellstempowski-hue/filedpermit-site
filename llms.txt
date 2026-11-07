@@ -40,9 +40,14 @@ Counts from Troy's own public permit records: 863 permits filed Sep 28 – Oct 2
 - Roll-off dumpster: https://filedpermit.com/troy/roll-off-dumpster — 79 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
 - Building-materials suppliers: https://filedpermit.com/troy/suppliers — 863 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
 
+## Free permit lookup
+
+- https://filedpermit.com/lookup — every building permit filed in Troy, MI, in the latest hand-verified week (301 permits, Oct 27 – Nov 2, 2026), searchable by street and trade, free with no email required. Filer names shown in full (public record); phone/email contacts are the subscriber layer. Free email alerts for new Troy permits in your trade are offered on the same page.
+
 ## Key pages
 
 - Home / free-list signup: https://filedpermit.com/
+- Free Troy permit lookup + alerts: https://filedpermit.com/lookup
 - Referral program (one free month when a referred subscriber pays month one): https://filedpermit.com/referral
 - Sitemap: https://filedpermit.com/sitemap.xml
 
