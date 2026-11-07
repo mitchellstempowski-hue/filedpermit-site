@@ -382,3 +382,37 @@ section { padding: 56px 0; }
 .coverage-strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
 .coverage-chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 13px; font-size: 0.9rem; color: var(--ink-soft); }
 .coverage-chip.verified { border-color: var(--accent); background: #f4f9fd; font-weight: 650; color: var(--ink); }
+
+/* Screen-demo facade (Nov 7, 2026 — Media Standard build B: facade only,
+   poster + play button; nothing loads from YouTube before the click) */
+.demo-facade {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  background: #0d1b28;
+  cursor: pointer;
+}
+.demo-facade img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.demo-facade .demo-play {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(9, 26, 43, 0.16);
+  transition: background 0.15s;
+}
+.demo-facade:hover .demo-play, .demo-facade:focus-visible .demo-play { background: rgba(9, 26, 43, 0.32); }
+.demo-facade:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.demo-facade .demo-length {
+  position: absolute; right: 12px; bottom: 12px;
+  background: rgba(9, 26, 43, 0.85); color: #fff;
+  font-size: 0.85rem; font-weight: 700;
+  padding: 3px 9px; border-radius: 6px;
+}
+.demo-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.demo-facade.is-playing { cursor: default; }
+.demo-transcript { margin-top: 14px; color: var(--ink-soft); font-size: 0.97rem; }
+.demo-transcript summary { cursor: pointer; font-weight: 650; color: var(--accent); }
+.demo-transcript p { margin-top: 10px; max-width: 720px; }
+.demo-wrap { margin-top: 8px; }

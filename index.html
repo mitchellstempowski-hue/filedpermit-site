@@ -294,6 +294,53 @@
     </div>
   </section>
   <!-- media:lookup:end -->
+  <!-- media:demo:start -->
+  <section class="sample media-demo">
+    <div class="wrap">
+      <h2>Watch it work — the 1:34 screen demo</h2>
+      <p class="sample-note">A screen recording of the real site — the free Troy lookup, a sample list, and the Michigan Permit Index. Captions on, no narration, and nothing loads from YouTube until you press play.</p>
+      <div class="demo-facade" data-video-id="FILEDPERMIT_DEMO_VIDEO_ID" role="button" tabindex="0" aria-label="Play the FiledPermit screen demo video (1:34)">
+        <img src="/assets/demo-poster.webp" width="960" height="540" loading="lazy" decoding="async" alt="Frame from the FiledPermit screen demo: the free Troy permit lookup filtered to the permits filed on Big Beaver, with the caption 'Search any street.'">
+        <span class="demo-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><rect width="68" height="48" rx="12" fill="#0b5fa5"></rect><path d="M27 15.5v17l15-8.5z" fill="#fff"></path></svg></span>
+        <span class="demo-length" aria-hidden="true">1:34</span>
+      </div>
+      <details class="demo-transcript">
+        <summary>Read the transcript</summary>
+              <p>FiledPermit — every building permit filed in Troy, Michigan, tracked from the city&#x27;s own public records.</p>
+              <p>The free lookup: all 301 permits filed Oct 27 – Nov 2, 2026. Free — no email required.</p>
+              <p>Search any street. “Big Beaver” narrows the week to 12 permits.</p>
+              <p>Or filter by your trade — roofing alone filed 48 permits that week.</p>
+              <p>Every subscriber row carries the filer&#x27;s phone and email wherever the public record has them — plus a first-touch line written for that row.</p>
+              <p>The full sample week: 137 permits, $872,043 in declared value. Contacts come only from public records — never guessed.</p>
+              <p>The Michigan Permit Index: 1,164 permits and $20,564,179 in declared value across two hand-verified windows.</p>
+              <p>Your first list is free — no card to start. Then $99 a month, month-to-month, every Monday by 6 AM.</p>
+      </details>
+      <script>
+(function () {
+  if (window.__fpDemoInit) return;
+  window.__fpDemoInit = true;
+  document.querySelectorAll('.demo-facade').forEach(function (facade) {
+    function play() {
+      if (facade.classList.contains('is-playing')) return;
+      var ifr = document.createElement('iframe');
+      ifr.src = 'https://www.youtube-nocookie.com/embed/' + facade.getAttribute('data-video-id') + '?autoplay=1&rel=0';
+      ifr.title = 'FiledPermit screen demo — the free Troy permit lookup, a sample list, and the Michigan Permit Index';
+      ifr.setAttribute('allow', 'accelerometer; autoplay; encrypted-media; picture-in-picture');
+      ifr.setAttribute('allowfullscreen', '');
+      facade.innerHTML = '';
+      facade.appendChild(ifr);
+      facade.classList.add('is-playing');
+    }
+    facade.addEventListener('click', play);
+    facade.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); }
+    });
+  });
+})();
+</script>
+    </div>
+  </section>
+  <!-- media:demo:end -->
   <!-- HOW IT WORKS -->
   <section class="how">
     <div class="wrap">
