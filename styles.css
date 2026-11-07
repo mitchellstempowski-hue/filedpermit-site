@@ -345,3 +345,40 @@ section { padding: 56px 0; }
   padding: 0.65rem 0.85rem;
   font-size: 0.92rem;
 }
+
+/* Media evidence (Nov 7, 2026 — Media Standard build A: real captures only) */
+.media-figure { margin: 26px 0 10px; }
+.media-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  background: #fff;
+}
+.media-figure figcaption { margin-top: 14px; }
+.callout-legend { list-style: none; display: grid; gap: 9px; }
+.callout-legend li { display: flex; gap: 11px; align-items: flex-start; color: var(--ink-soft); font-size: 0.97rem; }
+.callout-badge {
+  flex: 0 0 auto;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 750;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+.pipeline-strip { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 2px 0 14px; color: var(--ink-soft); font-size: 0.95rem; }
+.pipeline-strip .p-step { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; font-weight: 600; }
+.pipeline-strip .arr { color: var(--accent); font-weight: 800; }
+.coverage-line { color: var(--muted); font-size: 0.95rem; max-width: 720px; margin-bottom: 18px; }
+.method-diagram { margin: 18px 0 6px; }
+.method-diagram svg { display: block; width: 100%; height: auto; }
+.coverage-strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+.coverage-chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 13px; font-size: 0.9rem; color: var(--ink-soft); }
+.coverage-chip.verified { border-color: var(--accent); background: #f4f9fd; font-weight: 650; color: var(--ink); }
