@@ -1,0 +1,53 @@
+# FiledPermit
+
+> FiledPermit sends contractors, subcontractors, and building-materials suppliers the general contractors and owners who pulled building permits in their metro — with contacts wherever the public record carries them, plus a ready-to-send first-touch line for every row. A filed permit usually already has a contractor attached; FiledPermit is built for the subs and suppliers who sell to the builders, so they can be in front of the GCs and owners before their next job starts.
+
+## What subscribers get
+
+- The week's new building permits for their cities, delivered every Monday by 6 AM (email + CSV, plus a text alert for high-value rows)
+- Every row: address, scope in plain words, valuation, GC/owner name, phone, email, permit date, and a written first-touch line
+- A pre-filled 3-touch outreach sequence with every delivery
+- Service area: metro Detroit first — Oakland, Macomb, and Wayne counties, Michigan (nationwide by city feed)
+
+## Plans and prices
+
+- Standard — $99/mo, month-to-month, cancel by reply: every matching permit in your cities, every Monday by 6 AM
+- Standard annual option — $990/yr (two months free)
+- Territory Exclusive — $249/mo: everything in Standard, and you are the only subscriber in your trade who gets your set of cities
+- First list free — no card required to receive it; a reminder email goes out the day before the first charge
+
+## Guarantees (in writing)
+
+- Fewer than 10 matching permits in your cities in a month — that month is free
+- A permit filed in your cities that FiledPermit misses — you don't pay for that period
+- Guarantees cover counts and completeness only, never jobs won
+
+## Troy, Michigan — permits by trade (public data pages)
+
+Counts from Troy's own public permit records: 863 permits filed Sep 28 – Oct 24, 2026. Trade categories overlap.
+
+- HVAC: https://filedpermit.com/troy/hvac — 221 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Plumbing: https://filedpermit.com/troy/plumbing — 187 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Electrical: https://filedpermit.com/troy/electrical — 166 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Roofing: https://filedpermit.com/troy/roofing — 131 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Kitchen & bath: https://filedpermit.com/troy/kitchen-bath — 87 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Remodeling: https://filedpermit.com/troy/remodeling — 78 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Excavation: https://filedpermit.com/troy/excavation — 30 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Concrete: https://filedpermit.com/troy/concrete — 25 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Fencing: https://filedpermit.com/troy/fencing — 16 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Demolition: https://filedpermit.com/troy/demolition — 5 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Tree service: https://filedpermit.com/troy/tree-service — 79 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Roll-off dumpster: https://filedpermit.com/troy/roll-off-dumpster — 79 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+- Building-materials suppliers: https://filedpermit.com/troy/suppliers — 863 permits/projects filed in Troy, Sep 28 – Oct 24, 2026
+
+## Key pages
+
+- Home / free-list signup: https://filedpermit.com/
+- Referral program (one free month when a referred subscriber pays month one): https://filedpermit.com/referral
+- Sitemap: https://filedpermit.com/sitemap.xml
+
+## Contact
+
+- Email: hello@filedpermit.com
+- Phone: (586) 203-9434
+- FiledPermit is a service of MS ECOM LLC
