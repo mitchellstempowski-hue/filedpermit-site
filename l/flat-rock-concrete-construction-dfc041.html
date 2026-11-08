@@ -37,6 +37,11 @@ section{padding:34px 0}h2{font-size:1.4rem;margin-bottom:14px}
 .unlock{background:var(--bg-soft);border-radius:18px;padding:28px 24px;box-shadow:var(--shadow)}
 .unlock form{display:grid;gap:12px;max-width:480px}.unlock input{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;min-height:50px;width:100%}
 .unlock-error{margin-top:14px;color:#8c2b1d;font-weight:600}
+.claim{border:1.5px solid var(--accent);background:linear-gradient(180deg,#f4f9fd,#fff);border-radius:18px;padding:28px 24px;box-shadow:var(--shadow)}
+.claim form{display:grid;gap:12px;max-width:480px;margin-top:16px}
+.claim input,.claim select{font:inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;min-height:50px;width:100%;background:#fff}
+.claim label{font-weight:600;color:var(--ink-soft);font-size:.95rem;display:grid;gap:6px}
+.claim .or-line{margin-top:20px;color:var(--ink-soft)}
 footer{background:var(--ink);color:#aebdc9;padding:34px 0 40px;font-size:.92rem;margin-top:20px}footer strong{color:#fff}
 .note{color:var(--muted);font-size:.92rem}
 .worked{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);padding:22px 24px}
@@ -76,6 +81,41 @@ footer{background:var(--ink);color:#aebdc9;padding:34px 0 40px;font-size:.92rem;
 <p class="note" style="margin-top:12px">Contact details are on the full list — we never guess a phone or email; every one is pulled from a public record or the firm's own site.</p>
 </div></section>
 <section style="padding-top:6px"><div class="wrap">
+<div class="claim">
+<h2>Claim Concrete in Oakland County — before another concrete firm does</h2>
+<p style="color:var(--ink-soft);margin-top:10px">One concrete firm per county gets this list — and the list on this page is Troy, in Oakland County. It's $99/mo, and your first list is free — no card to start. While you're subscribed, no other concrete firm in Oakland County can buy it. When the concrete spot is taken, it's taken.</p>
+<form id="claim-form" action="https://api.web3forms.com/submit" method="post">
+<input type="hidden" name="access_key" value="1657aba7-394d-40fb-bae9-c0aa68e5c008">
+<input type="hidden" name="subject" value="FiledPermit county claim — Flat Rock Concrete Construction">
+<input type="hidden" name="from_name" value="FiledPermit sample page">
+<input type="hidden" name="signup_source" value="sample-claim">
+<input type="hidden" name="token" value="flat-rock-concrete-construction-dfc041">
+<input type="hidden" name="business" value="Flat Rock Concrete Construction">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<label for="claim-name">Name
+<input type="text" id="claim-name" name="name" autocomplete="name" required>
+</label>
+<label for="claim-email">Email
+<input type="email" id="claim-email" name="email" autocomplete="email" required>
+</label>
+<label for="claim-trade">Trade
+<select id="claim-trade" name="trade" required>
+<option>Roofing</option><option>HVAC</option><option>Plumbing</option><option>Electrical</option><option selected>Concrete</option><option>Excavation</option><option>Demolition</option><option>Dumpster / Roll-off</option><option>Fencing</option><option>Tree Service</option><option>Remodeling / General Contractor</option><option>Kitchen &amp; Bath</option><option>Supplier / Building Materials</option><option>Other</option>
+</select>
+</label>
+<label for="claim-cities">Cities you serve
+<input type="text" id="claim-cities" name="cities" value="Troy" required>
+</label>
+<button class="btn" type="submit">Claim Oakland County — send my free list</button>
+</form>
+<div id="claim-done" hidden><h3>Claim noted — watch your inbox.</h3><p>Your first list is free and lands Monday by 6 AM, from hello@filedpermit.com — and your claim on the concrete spot for Oakland County is on file with it. While you're subscribed, no other concrete firm in the county can buy this list.</p></div>
+<p id="claim-error" class="unlock-error" hidden>That didn't go through — please try again, or email <a href="mailto:hello@filedpermit.com">hello@filedpermit.com</a> and we'll note your claim by hand.</p>
+<p class="or-line">Ready to lock it today instead of starting free? <a class="btn" href="https://buy.stripe.com/cNidR93r7cft8xOcQnfMA00">Claim Oakland County now — start paid, $99/mo</a></p>
+<p class="guarantee"><strong>The guarantee, in writing:</strong> fewer than 10 matching permits in your cities in a month? That month is free. Permits filed in your cities that we miss? You don't pay for that period. Cancel by reply, any time — no contract, no call required.</p>
+<p class="trust"><strong>Proof before card:</strong> the first list is free. We'll email you the day before your first charge.</p>
+</div>
+</div></section>
+<section style="padding-top:6px"><div class="wrap">
 <div class="worked"><p class="worked-label">Worked example — from a real sample list</p>
 <h2>One row, start to finish</h2>
 <p style="color:var(--ink-soft);margin-bottom:16px">This is one real row from the Troy sample list for Oct 20–26, 2026. It is a worked example, not a testimonial and not a claimed result — it shows exactly what lands on a subscriber's list.</p>
@@ -109,6 +149,6 @@ footer{background:var(--ink);color:#aebdc9;padding:34px 0 40px;font-size:.92rem;
 <script>
 try{var fd=new FormData();fd.append('access_key','1657aba7-394d-40fb-bae9-c0aa68e5c008');fd.append('form_name','FiledPermit list view');fd.append('subject','FiledPermit list VIEW — Flat Rock Concrete Construction');fd.append('token','flat-rock-concrete-construction-dfc041');fd.append('business','Flat Rock Concrete Construction');fd.append('trade','concrete');fetch('https://api.web3forms.com/submit',{method:'POST',body:fd,keepalive:true}).catch(function(){});}catch(e){}
 (function(){try{var d=new Date();var diff=(5-d.getDay()+7)%7;var f=new Date(d.getFullYear(),d.getMonth(),d.getDate()+diff);var s=f.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});var els=document.querySelectorAll('.hold-friday');for(var i=0;i<els.length;i++){els[i].textContent=s;}}catch(e){}})();
-var uf=document.getElementById('unlock-form');if(uf){uf.addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;var err=document.getElementById('unlock-error');if(err)err.hidden=true;fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(d){if(d&&d.success){f.hidden=true;document.getElementById('unlock-done').hidden=false;}else{if(err)err.hidden=false;}}).catch(function(){if(err)err.hidden=false;});});}
+var uf=document.getElementById('unlock-form');if(uf){uf.addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;var err=document.getElementById('unlock-error');if(err)err.hidden=true;fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(d){if(d&&d.success){f.hidden=true;document.getElementById('unlock-done').hidden=false;}else{if(err)err.hidden=false;}}).catch(function(){if(err)err.hidden=false;});});}var cf=document.getElementById('claim-form');if(cf){cf.addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;var err=document.getElementById('claim-error');if(err)err.hidden=true;fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json();}).then(function(d){if(d&&d.success){f.hidden=true;document.getElementById('claim-done').hidden=false;}else{if(err)err.hidden=false;}}).catch(function(){if(err)err.hidden=false;});});}
 </script>
 </body></html>
