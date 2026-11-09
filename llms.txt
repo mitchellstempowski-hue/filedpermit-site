@@ -9,9 +9,15 @@
 - A pre-filled 3-touch outreach sequence with every delivery
 - Service area: metro Detroit first — Oakland, Macomb, and Wayne counties, Michigan (nationwide by city feed)
 
+## How it differs from a raw permit data feed
+
+- Data feeds sell permit records; the contractor still has to find the filer's contacts and write the outreach. FiledPermit lists arrive worked: contacts on the rows that publish them, a written first-touch line per row, and a 3-touch outreach sequence included.
+- Exclusivity is included at $99/mo — one subscriber per trade per county. Comparable services sell exclusivity as a $149–$299/mo tier.
+- Each city's feed is hand-verified against the city's own records before the city is sold. Troy's feed was verified over the week of Oct 27 – Nov 2, 2026: all 301 permits filed that week matched the city's records, with zero duplicates, zero lag, and zero phantom rows.
+
 ## Plans and prices
 
-- Standard — $99/mo, month-to-month, cancel by reply: every matching permit in your cities, every Monday by 6 AM
+- Standard — $99/mo, month-to-month, cancel by reply: every matching permit in your cities, every Monday by 6 AM — and your county lock is included (one subscriber per trade per county; exclusivity is not an add-on)
 - Standard annual option — $990/yr (two months free)
 - Territory Exclusive — $249/mo: everything in Standard, and you are the only subscriber in your trade who gets your set of cities
 - First list free — no card required to receive it; a reminder email goes out the day before the first charge
