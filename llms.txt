@@ -57,6 +57,7 @@ Counts from Troy's own public permit records: 863 permits filed Sep 28 – Oct 2
 ## Key pages
 
 - Home / free-list signup: https://filedpermit.com/
+- Fresh Permit Alerts (real Troy permits posted as weekly teardowns — project, value, filer, and the trades each project creates work for; free sample alert offered on the page): https://filedpermit.com/alerts
 - Michigan Permit Index (original data): https://filedpermit.com/michigan-permit-index
 - Free Troy permit lookup + alerts: https://filedpermit.com/lookup
 - Referral program (double-sided: the referred contractor's first month is free; the referrer earns one free month — a credit for one month of their plan — when the referred subscriber pays their first paid month): https://filedpermit.com/referral
