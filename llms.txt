@@ -28,6 +28,13 @@
 - A permit filed in your cities that FiledPermit misses — you don't pay for that period
 - Guarantees cover counts and completeness only, never jobs won
 
+## Done-for-you permit filing — Troy, MI pilot
+
+- https://filedpermit.com/filing — FiledPermit also files building permits FOR contractors in Troy, MI (pilot): $399 flat per permit, no subscription. City fees are separate, paid to the city at city rates with no markup.
+- Scope: electrical, mechanical (HVAC), plumbing, and sewer permits, plus building permits for roofing, windows, and siding (filed through BS&A Online), and other in-scope building permits through the City of Troy's emailed-PDF channel. The contractor is always the applicant of record — FiledPermit prepares the application as agent, the contractor reviews and signs, FiledPermit submits and chases status. Everything runs by email; no calls or portals for the client to learn.
+- First-permit performance guarantee: if a complete filing is not submitted within 2 business days of receiving complete job details and the signed application, the $399 is refunded in full. A paperwork error by FiledPermit is fixed and refiled free, or refunded. Permit approval is never guaranteed — the city decides.
+- No payment is requested before scope confirmation (within one business day of intake).
+
 ## Troy, Michigan — permits by trade (public data pages)
 
 Counts from Troy's own public permit records: 863 permits filed Sep 28 – Oct 24, 2026. Trade categories overlap.
@@ -57,6 +64,7 @@ Counts from Troy's own public permit records: 863 permits filed Sep 28 – Oct 2
 ## Key pages
 
 - Home / free-list signup: https://filedpermit.com/
+- Done-for-you permit filing (Troy pilot, $399 flat per permit): https://filedpermit.com/filing
 - Fresh Permit Alerts (real Troy permits posted as weekly teardowns — project, value, filer, and the trades each project creates work for; free sample alert offered on the page): https://filedpermit.com/alerts
 - Michigan Permit Index (original data): https://filedpermit.com/michigan-permit-index
 - Free Troy permit lookup + alerts: https://filedpermit.com/lookup
