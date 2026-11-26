@@ -416,3 +416,7 @@ section { padding: 56px 0; }
 .demo-transcript summary { cursor: pointer; font-weight: 650; color: var(--accent); }
 .demo-transcript p { margin-top: 10px; max-width: 720px; }
 .demo-wrap { margin-top: 8px; }
+
+/* The hidden attribute must always win over component display rules
+   (form success/error toggling depends on it). */
+[hidden] { display: none !important; }
