@@ -1,1 +1,0 @@
-{"cleanUrls":true,"redirects":[{"destination":"https://filedpermit.com/:path*","has":[{"type":"host","value":"www.filedpermit.com"}],"permanent":true,"source":"/:path*"}]}
